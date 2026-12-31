@@ -1,0 +1,4 @@
+# Les variables secrètes (DATABASE_URL, COOKIE_SECURE) se règlent dans l'interface Netlify.
+[build]
+  command = "bun run build"
+  publish = "dist"
