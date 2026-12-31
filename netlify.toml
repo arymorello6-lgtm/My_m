@@ -2,3 +2,9 @@
 [build]
   command = "bun run build"
   publish = "dist"
+
+# Les cadres des cartes restent en cache une semaine dans le navigateur.
+[[headers]]
+  for = "/cards/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

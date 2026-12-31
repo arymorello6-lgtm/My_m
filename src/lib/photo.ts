@@ -1,11 +1,11 @@
 // 1 200 000 caractères en base64 = environ 900 Ko de photo.
 const MAX_BASE64 = 1_200_000;
 
-// Réduit la photo dans le navigateur (1600 px max, JPEG) ; les métadonnées, dont le GPS, sont retirées.
-export async function preparePhoto(file: File) {
+// Réduit la photo dans le navigateur (1600 px max par défaut, JPEG) ; les métadonnées, dont le GPS, sont retirées.
+export async function preparePhoto(file: File, maxSide = 1600) {
   const bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
   // XAMPP limite souvent un envoi à MySQL à 1 Mo : on réduit jusqu'à passer dessous.
-  let side = 1600;
+  let side = maxSide;
   let quality = 0.82;
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d");
