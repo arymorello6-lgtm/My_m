@@ -1,16 +1,3 @@
-# Éclat App Landing
-
-crée une jolie landing page avec plusieurs sections dans le même thème, même police et palette de couleur pour cette app, et les pages de connexion, inscription(séparé en deux comme sur cette image) ne doit être attaché ni à google, mail etc, juste des champs où on renseigne son nom et mot de passe. sur la version android à droite l'image ne doit pas apparaitre.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6c9051ea-b46e-43c0-8ad3-0942c439e898).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Installation locale
 
